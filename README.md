@@ -1,23 +1,12 @@
-# Hi there, I'm Aaryan Jain 👋 
+Hey there, 
+IronJam here (boring name: Aaryan Jain)
 
-Welcome to my GitHub profile! Here's a little bit about me:
+- GSOC 2025 student developer 
+- PLDG Cohort 6 developer 
+- ETH Global Dehli ASI and 0g track winner 
+- Token2049 Singapore 2025 celo track winner 
 
-## 🚀 About Me
-- 🔭 I’m currently working on various open source projects.
-- 🌱 I’m currently learning advanced algorithms and data structures.
-- 👯 I’m looking to collaborate on exciting development projects.
-- 📫 How to reach me: [aaryanjain888@gmail.com](mailto:aaryanjain888@gmail.com)
+I plan on doing more open source development this year.
+Reach out to me on Discord (aaryan11) or linkedin ([here](https://www.linkedin.com/in/aaryan-jain-02b44827a/)) 
 
-## 🛠️ Technologies & Tools
-- 💻 Languages: JavaScript, Python, C++, Java, Solidity, Rust, Dart, Foundry, Hardhat
-- 🌐 Web Development: HTML, CSS, React, Node.js, Django, Redis, Celery, Zero knowledge Proofs, Smart contract development
-- 🛢️ Databases: MongoDB, MySQL, PostgreSQL, Redis 
-- ⚙️ Tools: Git, Docker,Figma
-
-## 📫 Connect with Me
-- [LinkedIn](https://www.linkedin.com/in/aaryan-jain-02b44827a/)
-- [Gmail](aaryanjain888@gmail.com)
-- Discord Username: aaryan11
-
-Thanks for visiting my profile! Have a great day! 😊
- 
+Have a nice day without any bugs :) 
