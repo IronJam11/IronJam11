@@ -1,6 +1,7 @@
 Hey there, 
 IronJam here (boring name: Aaryan Jain)
 
+- Amazon Summer intern
 - GSOC 2025 student developer 
 - PLDG Cohort 6 developer 
 - ETH Global Dehli ASI and 0g track winner 
